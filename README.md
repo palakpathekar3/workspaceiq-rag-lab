@@ -210,8 +210,8 @@ Recorded result: 45 passed, zero failures.
 - The small local model can confuse entities,
   deadlines and false premises.
 - Evaluation labels are AI-assisted.
-- The dashboard was launched locally, but complete
-  browser testing was limited by system memory.
+- Initial browser testing was limited by system memory.
+  Subsequent local functional tests passed.
 
 ## Documentation
 
@@ -221,3 +221,12 @@ Recorded result: 45 passed, zero failures.
 ## Author
 
 Palak Pathekar
+
+
+## Final Functional Testing
+
+- All four dashboard pages verified locally.
+- Five selected live Q&A tests passed.
+- 45/45 automated tests passed in 9.93 seconds.
+- Grouped evaluation charts verified.
+- [Live testing report](docs/live_testing.md)
