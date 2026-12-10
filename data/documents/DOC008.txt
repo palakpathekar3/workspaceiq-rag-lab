@@ -1,0 +1,4 @@
+Document ID: DOC008
+Title: Meeting Room Capacity
+
+Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.

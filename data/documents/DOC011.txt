@@ -1,0 +1,4 @@
+Document ID: DOC011
+Title: Employee Onboarding
+
+New employees must complete onboarding within 5 working days. HR coordinates onboarding.

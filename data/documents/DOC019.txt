@@ -1,0 +1,4 @@
+Document ID: DOC019
+Title: Restricted Area Access
+
+Server room access is limited to authorized IT administrators. Others require written IT manager approval.

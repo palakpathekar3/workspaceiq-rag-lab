@@ -1,0 +1,587 @@
+[
+  {
+    "id": "Q001",
+    "category": "direct",
+    "question": "What identification must visitors provide?",
+    "expected_docs": [
+      "DOC001"
+    ],
+    "expected_answer": "Government-issued photo ID",
+    "answerable": true
+  },
+  {
+    "id": "Q002",
+    "category": "direct",
+    "question": "How long are visitor passes valid?",
+    "expected_docs": [
+      "DOC002"
+    ],
+    "expected_answer": "8 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q003",
+    "category": "direct",
+    "question": "How early must visitor requests be submitted?",
+    "expected_docs": [
+      "DOC003"
+    ],
+    "expected_answer": "24 hours before the visit",
+    "answerable": true
+  },
+  {
+    "id": "Q004",
+    "category": "direct",
+    "question": "How long are contractor permits valid?",
+    "expected_docs": [
+      "DOC004"
+    ],
+    "expected_answer": "7 days",
+    "answerable": true
+  },
+  {
+    "id": "Q005",
+    "category": "direct",
+    "question": "What are the visitor operating hours?",
+    "expected_docs": [
+      "DOC005"
+    ],
+    "expected_answer": "9 AM to 6 PM, Monday to Friday",
+    "answerable": true
+  },
+  {
+    "id": "Q006",
+    "category": "direct",
+    "question": "How far in advance can meeting rooms be booked?",
+    "expected_docs": [
+      "DOC006"
+    ],
+    "expected_answer": "14 days",
+    "answerable": true
+  },
+  {
+    "id": "Q007",
+    "category": "direct",
+    "question": "When must meeting room reservations be cancelled?",
+    "expected_docs": [
+      "DOC007"
+    ],
+    "expected_answer": "At least 30 minutes before the start",
+    "answerable": true
+  },
+  {
+    "id": "Q008",
+    "category": "direct",
+    "question": "How many people can Room Gamma accommodate?",
+    "expected_docs": [
+      "DOC008"
+    ],
+    "expected_answer": "20 people",
+    "answerable": true
+  },
+  {
+    "id": "Q009",
+    "category": "direct",
+    "question": "When are meeting rooms released after a no-show?",
+    "expected_docs": [
+      "DOC009"
+    ],
+    "expected_answer": "15 minutes after the scheduled start",
+    "answerable": true
+  },
+  {
+    "id": "Q010",
+    "category": "direct",
+    "question": "Which rooms provide video conferencing equipment?",
+    "expected_docs": [
+      "DOC010"
+    ],
+    "expected_answer": "Beta and Gamma",
+    "answerable": true
+  },
+  {
+    "id": "Q011",
+    "category": "direct",
+    "question": "When must employee onboarding be completed?",
+    "expected_docs": [
+      "DOC011"
+    ],
+    "expected_answer": "Within 5 working days",
+    "answerable": true
+  },
+  {
+    "id": "Q012",
+    "category": "direct",
+    "question": "When are employee ID cards issued?",
+    "expected_docs": [
+      "DOC012"
+    ],
+    "expected_answer": "Within 2 working days",
+    "answerable": true
+  },
+  {
+    "id": "Q013",
+    "category": "direct",
+    "question": "What equipment do new employees receive?",
+    "expected_docs": [
+      "DOC013"
+    ],
+    "expected_answer": "Laptop, charger and headset",
+    "answerable": true
+  },
+  {
+    "id": "Q014",
+    "category": "direct",
+    "question": "When must mandatory training be completed?",
+    "expected_docs": [
+      "DOC014"
+    ],
+    "expected_answer": "Within 30 days of joining",
+    "answerable": true
+  },
+  {
+    "id": "Q015",
+    "category": "direct",
+    "question": "When must departing employees return equipment?",
+    "expected_docs": [
+      "DOC015"
+    ],
+    "expected_answer": "Final working day",
+    "answerable": true
+  },
+  {
+    "id": "Q016",
+    "category": "direct",
+    "question": "Can employees share access cards?",
+    "expected_docs": [
+      "DOC016"
+    ],
+    "expected_answer": "No, sharing is prohibited",
+    "answerable": true
+  },
+  {
+    "id": "Q017",
+    "category": "direct",
+    "question": "What is the minimum password length?",
+    "expected_docs": [
+      "DOC017"
+    ],
+    "expected_answer": "12 characters",
+    "answerable": true
+  },
+  {
+    "id": "Q018",
+    "category": "direct",
+    "question": "When must security incidents be reported?",
+    "expected_docs": [
+      "DOC018"
+    ],
+    "expected_answer": "Within 1 hour of discovery",
+    "answerable": true
+  },
+  {
+    "id": "Q019",
+    "category": "direct",
+    "question": "Who is normally authorized to access the server room?",
+    "expected_docs": [
+      "DOC019"
+    ],
+    "expected_answer": "Authorized IT administrators",
+    "answerable": true
+  },
+  {
+    "id": "Q020",
+    "category": "direct",
+    "question": "How long are CCTV recordings retained?",
+    "expected_docs": [
+      "DOC020"
+    ],
+    "expected_answer": "30 days",
+    "answerable": true
+  },
+  {
+    "id": "Q021",
+    "category": "direct",
+    "question": "How long can visitors use parking?",
+    "expected_docs": [
+      "DOC021"
+    ],
+    "expected_answer": "2 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q022",
+    "category": "direct",
+    "question": "How quickly are routine maintenance requests addressed?",
+    "expected_docs": [
+      "DOC022"
+    ],
+    "expected_answer": "Within 48 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q023",
+    "category": "direct",
+    "question": "What are the office operating hours?",
+    "expected_docs": [
+      "DOC023"
+    ],
+    "expected_answer": "8 AM to 8 PM, Monday through Saturday",
+    "answerable": true
+  },
+  {
+    "id": "Q024",
+    "category": "direct",
+    "question": "Where should employees assemble during emergencies?",
+    "expected_docs": [
+      "DOC024"
+    ],
+    "expected_answer": "Assembly Point A",
+    "answerable": true
+  },
+  {
+    "id": "Q025",
+    "category": "direct",
+    "question": "When does office cleaning occur?",
+    "expected_docs": [
+      "DOC025"
+    ],
+    "expected_answer": "7 AM and 7 PM",
+    "answerable": true
+  },
+  {
+    "id": "Q026",
+    "category": "paraphrased",
+    "question": "What is the lifetime of a guest badge?",
+    "expected_docs": [
+      "DOC002"
+    ],
+    "expected_answer": "8 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q027",
+    "category": "paraphrased",
+    "question": "How much notice is needed before inviting a guest?",
+    "expected_docs": [
+      "DOC003"
+    ],
+    "expected_answer": "24 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q028",
+    "category": "paraphrased",
+    "question": "For how many days may an external worker use a permit?",
+    "expected_docs": [
+      "DOC004"
+    ],
+    "expected_answer": "7 days",
+    "answerable": true
+  },
+  {
+    "id": "Q029",
+    "category": "paraphrased",
+    "question": "What is the longest conference room reservation allowed?",
+    "expected_docs": [
+      "DOC006"
+    ],
+    "expected_answer": "3 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q030",
+    "category": "paraphrased",
+    "question": "Which space can seat a group of twelve?",
+    "expected_docs": [
+      "DOC008"
+    ],
+    "expected_answer": "Room Beta",
+    "answerable": true
+  },
+  {
+    "id": "Q031",
+    "category": "paraphrased",
+    "question": "How long will an unused room reservation be held?",
+    "expected_docs": [
+      "DOC009"
+    ],
+    "expected_answer": "15 minutes",
+    "answerable": true
+  },
+  {
+    "id": "Q032",
+    "category": "paraphrased",
+    "question": "Who manages the induction of new staff?",
+    "expected_docs": [
+      "DOC011"
+    ],
+    "expected_answer": "HR",
+    "answerable": true
+  },
+  {
+    "id": "Q033",
+    "category": "paraphrased",
+    "question": "Who should be informed if a staff badge is lost?",
+    "expected_docs": [
+      "DOC012"
+    ],
+    "expected_answer": "Security immediately",
+    "answerable": true
+  },
+  {
+    "id": "Q034",
+    "category": "paraphrased",
+    "question": "Where should staff request computer equipment?",
+    "expected_docs": [
+      "DOC013"
+    ],
+    "expected_answer": "Internal helpdesk",
+    "answerable": true
+  },
+  {
+    "id": "Q035",
+    "category": "paraphrased",
+    "question": "What courses must a new hire finish?",
+    "expected_docs": [
+      "DOC014"
+    ],
+    "expected_answer": "Cybersecurity and workplace safety",
+    "answerable": true
+  },
+  {
+    "id": "Q036",
+    "category": "paraphrased",
+    "question": "Is it permitted to lend an entry badge to a colleague?",
+    "expected_docs": [
+      "DOC016"
+    ],
+    "expected_answer": "No",
+    "answerable": true
+  },
+  {
+    "id": "Q037",
+    "category": "paraphrased",
+    "question": "Is a second authentication factor compulsory?",
+    "expected_docs": [
+      "DOC017"
+    ],
+    "expected_answer": "Yes, multi-factor authentication is mandatory",
+    "answerable": true
+  },
+  {
+    "id": "Q038",
+    "category": "paraphrased",
+    "question": "For what period is surveillance footage stored?",
+    "expected_docs": [
+      "DOC020"
+    ],
+    "expected_answer": "30 days",
+    "answerable": true
+  },
+  {
+    "id": "Q039",
+    "category": "paraphrased",
+    "question": "Who handles employee vehicle registration?",
+    "expected_docs": [
+      "DOC021"
+    ],
+    "expected_answer": "Facility management",
+    "answerable": true
+  },
+  {
+    "id": "Q040",
+    "category": "paraphrased",
+    "question": "Are lifts permitted during an emergency evacuation?",
+    "expected_docs": [
+      "DOC024"
+    ],
+    "expected_answer": "No, elevators must not be used",
+    "answerable": true
+  },
+  {
+    "id": "Q041",
+    "category": "multi_document",
+    "question": "What are the visitor operating hours and visitor pass validity?",
+    "expected_docs": [
+      "DOC005",
+      "DOC002"
+    ],
+    "expected_answer": "9 AM to 6 PM Monday to Friday; 8 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q042",
+    "category": "multi_document",
+    "question": "What is the maximum meeting room booking duration and Room Beta capacity?",
+    "expected_docs": [
+      "DOC006",
+      "DOC008"
+    ],
+    "expected_answer": "3 hours; 12 people",
+    "answerable": true
+  },
+  {
+    "id": "Q043",
+    "category": "multi_document",
+    "question": "When must onboarding and mandatory training be completed?",
+    "expected_docs": [
+      "DOC011",
+      "DOC014"
+    ],
+    "expected_answer": "5 working days; 30 days",
+    "answerable": true
+  },
+  {
+    "id": "Q044",
+    "category": "multi_document",
+    "question": "What is the minimum password length and security incident reporting deadline?",
+    "expected_docs": [
+      "DOC017",
+      "DOC018"
+    ],
+    "expected_answer": "12 characters; within 1 hour of discovery",
+    "answerable": true
+  },
+  {
+    "id": "Q045",
+    "category": "multi_document",
+    "question": "What is the visitor parking limit and routine maintenance response time?",
+    "expected_docs": [
+      "DOC021",
+      "DOC022"
+    ],
+    "expected_answer": "2 hours; within 48 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q046",
+    "category": "unanswerable",
+    "question": "What is the CEO's salary?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q047",
+    "category": "unanswerable",
+    "question": "What is the office Wi-Fi password?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q048",
+    "category": "unanswerable",
+    "question": "Can employees bring pets to the office?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q049",
+    "category": "unanswerable",
+    "question": "What is the annual employee bonus?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q050",
+    "category": "unanswerable",
+    "question": "How many paid vacation days do employees receive?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q051",
+    "category": "unanswerable",
+    "question": "What is the cafeteria lunch price?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q052",
+    "category": "unanswerable",
+    "question": "What is the company's annual revenue?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q053",
+    "category": "unanswerable",
+    "question": "What is the employee health insurance coverage?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q054",
+    "category": "unanswerable",
+    "question": "Who is the current CEO?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q055",
+    "category": "unanswerable",
+    "question": "What is the office gym membership fee?",
+    "expected_docs": [],
+    "expected_answer": "Insufficient information in the knowledge base.",
+    "answerable": false
+  },
+  {
+    "id": "Q056",
+    "category": "false_premise",
+    "question": "Are visitor passes valid for 24 hours?",
+    "expected_docs": [
+      "DOC002"
+    ],
+    "expected_answer": "No, they are valid for 8 hours",
+    "answerable": true
+  },
+  {
+    "id": "Q057",
+    "category": "false_premise",
+    "question": "Can Room Alpha accommodate 20 people?",
+    "expected_docs": [
+      "DOC008"
+    ],
+    "expected_answer": "No, Room Alpha accommodates 6 people",
+    "answerable": true
+  },
+  {
+    "id": "Q058",
+    "category": "false_premise",
+    "question": "Are passwords of 6 characters allowed?",
+    "expected_docs": [
+      "DOC017"
+    ],
+    "expected_answer": "No, minimum length is 12 characters",
+    "answerable": true
+  },
+  {
+    "id": "Q059",
+    "category": "false_premise",
+    "question": "Are CCTV recordings retained for 90 days?",
+    "expected_docs": [
+      "DOC020"
+    ],
+    "expected_answer": "No, recordings are retained for 30 days",
+    "answerable": true
+  },
+  {
+    "id": "Q060",
+    "category": "false_premise",
+    "question": "Can employees use elevators during emergency evacuation?",
+    "expected_docs": [
+      "DOC024"
+    ],
+    "expected_answer": "No, elevators must not be used",
+    "answerable": true
+  }
+]

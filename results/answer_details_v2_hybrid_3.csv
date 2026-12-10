@@ -1,0 +1,28 @@
+question_id,category,question,expected_answer,expected_docs,answerable,method,model,top_k,generated_answer,citations,retrieved_docs,retrieved_evidence,citation_valid,abstained,abstention_correct,latency_seconds,error,correctness_label,faithfulness_label,review_notes
+Q001,direct,What identification must visitors provide?,Government-issued photo ID,DOC001,True,hybrid,qwen2.5-coder:1.5b,5,Visitors must provide a valid government-issued photo ID and host name [DOC001].,DOC001,"DOC010,DOC001,DOC005,DOC024,DOC004","[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.",True,False,True,5.833,,,,
+Q002,direct,How long are visitor passes valid?,8 hours,DOC002,True,hybrid,qwen2.5-coder:1.5b,5,8 hours [DOC002].,DOC002,"DOC002,DOC001,DOC004,DOC003,DOC005","[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.",True,False,True,3.347,,,,
+Q003,direct,How early must visitor requests be submitted?,24 hours before the visit,DOC003,True,hybrid,qwen2.5-coder:1.5b,5,24 hours [DOC003].,DOC003,"DOC003,DOC022,DOC002,DOC013,DOC021","[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.",True,False,True,3.318,,,,

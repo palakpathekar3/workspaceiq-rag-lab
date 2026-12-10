@@ -1,0 +1,4 @@
+Document ID: DOC020
+Title: CCTV Retention
+
+CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.

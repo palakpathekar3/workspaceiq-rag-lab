@@ -1,0 +1,4 @@
+Document ID: DOC018
+Title: Security Incident Reporting
+
+Security incidents must be reported within 1 hour of discovery to the security operations team.

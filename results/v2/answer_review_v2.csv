@@ -1,0 +1,532 @@
+question_id,category,question,expected_answer,expected_docs,answerable,method,model,top_k,generated_answer,citations,retrieved_docs,retrieved_evidence,citation_valid,abstained,abstention_correct,latency_seconds,error,correctness_label,faithfulness_label,review_notes
+Q001,direct,What identification must visitors provide?,Government-issued photo ID,DOC001,True,hybrid,qwen2.5-coder:1.5b,5,Visitors must provide a valid government-issued photo ID and host name [DOC001].,DOC001,"DOC010,DOC001,DOC005,DOC024,DOC004","[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.",True,False,True,4.214,,1,1,
+Q002,direct,How long are visitor passes valid?,8 hours,DOC002,True,hybrid,qwen2.5-coder:1.5b,5,8 hours [DOC002].,DOC002,"DOC002,DOC001,DOC004,DOC003,DOC005","[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.",True,False,True,3.488,,1,1,
+Q003,direct,How early must visitor requests be submitted?,24 hours before the visit,DOC003,True,hybrid,qwen2.5-coder:1.5b,5,24 hours [DOC003].,DOC003,"DOC003,DOC022,DOC002,DOC013,DOC021","[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.",True,False,True,3.26,,1,1,
+Q004,direct,How long are contractor permits valid?,7 days,DOC004,True,hybrid,qwen2.5-coder:1.5b,5,7 days [DOC004].,DOC004,"DOC004,DOC002,DOC001,DOC022,DOC020","[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.",True,False,True,3.353,,1,1,
+Q005,direct,What are the visitor operating hours?,"9 AM to 6 PM, Monday to Friday",DOC005,True,hybrid,qwen2.5-coder:1.5b,5,"The visitor operating hours are from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval. [DOC005]",DOC005,"DOC005,DOC023,DOC003,DOC002,DOC021","[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.
+
+[DOC023] The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.",True,False,True,4.889,,1,1,
+Q006,direct,How far in advance can meeting rooms be booked?,14 days,DOC006,True,hybrid,qwen2.5-coder:1.5b,5,14 days in advance [DOC006].,DOC006,"DOC006,DOC009,DOC010,DOC007,DOC008","[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.
+
+[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.",True,False,True,3.936,,1,1,
+Q007,direct,When must meeting room reservations be cancelled?,At least 30 minutes before the start,DOC007,True,hybrid,qwen2.5-coder:1.5b,5,Reservations must be cancelled at least 30 minutes before the scheduled start [DOC007].,DOC007,"DOC007,DOC006,DOC009,DOC008,DOC010","[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.
+
+[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.",True,False,True,4.285,,1,1,
+Q008,direct,How many people can Room Gamma accommodate?,20 people,DOC008,True,hybrid,qwen2.5-coder:1.5b,5,20 people [DOC008].,DOC008,"DOC008,DOC010,DOC006,DOC007,DOC009","[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.",True,False,True,4.161,,1,1,
+Q009,direct,When are meeting rooms released after a no-show?,15 minutes after the scheduled start,DOC009,True,hybrid,qwen2.5-coder:1.5b,5,15 minutes after the scheduled start [DOC009].,DOC009,"DOC009,DOC006,DOC010,DOC007,DOC008","[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.
+
+[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.",True,False,True,4.057,,1,1,
+Q010,direct,Which rooms provide video conferencing equipment?,Beta and Gamma,DOC010,True,hybrid,qwen2.5-coder:1.5b,5,Beta and Gamma provide video conferencing equipment [DOC010].,DOC010,"DOC010,DOC013,DOC015,DOC009,DOC006","[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.",True,False,True,3.712,,1,1,
+Q011,direct,When must employee onboarding be completed?,Within 5 working days,DOC011,True,hybrid,qwen2.5-coder:1.5b,5,5 working days [DOC011].,DOC011,"DOC011,DOC014,DOC012,DOC015,DOC024","[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.
+
+[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.",True,False,True,3.317,,1,1,
+Q012,direct,When are employee ID cards issued?,Within 2 working days,DOC012,True,hybrid,qwen2.5-coder:1.5b,5,Employee ID cards are issued within 2 working days [DOC012].,DOC012,"DOC012,DOC015,DOC001,DOC016,DOC011","[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.",True,False,True,4.004,,1,1,
+Q013,direct,What equipment do new employees receive?,"Laptop, charger and headset",DOC013,True,hybrid,qwen2.5-coder:1.5b,5,"Laptop, charger, headset [DOC013].",DOC013,"DOC013,DOC011,DOC015,DOC010,DOC022","[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.",True,False,True,3.501,,1,1,
+Q014,direct,When must mandatory training be completed?,Within 30 days of joining,DOC014,True,hybrid,qwen2.5-coder:1.5b,5,30 days of joining [DOC014].,DOC014,"DOC014,DOC017,DOC024,DOC007,DOC002","[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.",True,False,True,3.135,,1,1,
+Q015,direct,When must departing employees return equipment?,Final working day,DOC015,True,hybrid,qwen2.5-coder:1.5b,5,On their final working day [DOC015].,DOC015,"DOC015,DOC013,DOC010,DOC016,DOC011","[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.",True,False,True,3.224,,1,1,
+Q016,direct,Can employees share access cards?,"No, sharing is prohibited",DOC016,True,hybrid,qwen2.5-coder:1.5b,5,No. Sharing access cards is prohibited [DOC016].,DOC016,"DOC016,DOC015,DOC012,DOC004,DOC019","[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC019] Server room access is limited to authorized IT administrators. Others require written IT manager approval.",True,False,True,3.189,,1,1,
+Q017,direct,What is the minimum password length?,12 characters,DOC017,True,hybrid,qwen2.5-coder:1.5b,5,12 characters [DOC017].,DOC017,"DOC017,DOC003,DOC016,DOC021,DOC006","[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.",True,False,True,3.261,,1,1,
+Q018,direct,When must security incidents be reported?,Within 1 hour of discovery,DOC018,True,hybrid,qwen2.5-coder:1.5b,5,Security incidents must be reported within 1 hour of discovery to the security operations team [DOC018].,DOC018,"DOC018,DOC012,DOC017,DOC020,DOC024","[DOC018] Security incidents must be reported within 1 hour of discovery to the security operations team.
+
+[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.",True,False,True,4.135,,1,1,
+Q019,direct,Who is normally authorized to access the server room?,Authorized IT administrators,DOC019,True,hybrid,qwen2.5-coder:1.5b,5,Authorized IT administrators [DOC019].,DOC019,"DOC019,DOC020,DOC016,DOC023,DOC004","[DOC019] Server room access is limited to authorized IT administrators. Others require written IT manager approval.
+
+[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC023] The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.",True,False,True,3.329,,1,1,
+Q020,direct,How long are CCTV recordings retained?,30 days,DOC020,True,hybrid,qwen2.5-coder:1.5b,5,30 days [DOC020].,DOC020,"DOC020,DOC004,DOC022,DOC002,DOC009","[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.",True,False,True,3.575,,1,1,
+Q021,direct,How long can visitors use parking?,2 hours,DOC021,True,hybrid,qwen2.5-coder:1.5b,5,2 hours [DOC021].,DOC021,"DOC021,DOC016,DOC001,DOC024,DOC005","[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.",True,False,True,3.582,,1,1,
+Q022,direct,How quickly are routine maintenance requests addressed?,Within 48 hours,DOC022,True,hybrid,qwen2.5-coder:1.5b,5,48 hours [DOC022].,DOC022,"DOC022,DOC003,DOC013,DOC004,DOC002","[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.",True,False,True,3.474,,1,1,
+Q023,direct,What are the office operating hours?,"8 AM to 8 PM, Monday through Saturday",DOC023,True,hybrid,qwen2.5-coder:1.5b,5,"The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval [DOC023].",DOC023,"DOC023,DOC005,DOC003,DOC025,DOC002","[DOC023] The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC025] Office cleaning occurs twice daily at 7 AM and 7 PM. Electronic waste goes into designated collection bins.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.",True,False,True,4.782,,1,1,
+Q024,direct,Where should employees assemble during emergencies?,Assembly Point A,DOC024,True,hybrid,qwen2.5-coder:1.5b,5,Assembly Point A [DOC024].,DOC024,"DOC024,DOC016,DOC015,DOC011,DOC021","[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.",True,False,True,3.433,,1,1,
+Q025,direct,When does office cleaning occur?,7 AM and 7 PM,DOC025,True,hybrid,qwen2.5-coder:1.5b,5,Office cleaning occurs twice daily at 7 AM and 7 PM [DOC025].,DOC025,"DOC025,DOC023","[DOC025] Office cleaning occurs twice daily at 7 AM and 7 PM. Electronic waste goes into designated collection bins.
+
+[DOC023] The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval.",True,False,True,2.77,,1,1,
+Q026,paraphrased,What is the lifetime of a guest badge?,8 hours,DOC002,True,hybrid,qwen2.5-coder:1.5b,5,8 hours [DOC002].,DOC002,"DOC002,DOC003,DOC001,DOC021,DOC018","[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC018] Security incidents must be reported within 1 hour of discovery to the security operations team.",True,False,True,3.413,,1,1,
+Q027,paraphrased,How much notice is needed before inviting a guest?,24 hours,DOC003,True,hybrid,qwen2.5-coder:1.5b,5,24 hours [DOC003].,DOC003,"DOC002,DOC003,DOC001,DOC021,DOC005","[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.",True,False,True,1.624,,1,1,
+Q028,paraphrased,For how many days may an external worker use a permit?,7 days,DOC004,True,hybrid,qwen2.5-coder:1.5b,5,7 days [DOC004].,DOC004,"DOC004,DOC020,DOC024,DOC016,DOC014","[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.",True,False,True,3.847,,1,1,
+Q029,paraphrased,What is the longest conference room reservation allowed?,3 hours,DOC006,True,hybrid,qwen2.5-coder:1.5b,5,3 hours [DOC006].,DOC006,"DOC006,DOC009,DOC007,DOC008,DOC010","[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.
+
+[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.
+
+[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.",True,False,True,4.13,,1,1,
+Q030,paraphrased,Which space can seat a group of twelve?,Room Beta,DOC008,True,hybrid,qwen2.5-coder:1.5b,5,Room Beta accommodates 12 people [DOC008].,DOC008,"DOC017,DOC008,DOC006,DOC014,DOC018","[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.
+
+[DOC018] Security incidents must be reported within 1 hour of discovery to the security operations team.",True,False,True,4.234,,1,1,
+Q031,paraphrased,How long will an unused room reservation be held?,15 minutes,DOC009,True,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC006,DOC009,DOC007,DOC008,DOC010","[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.
+
+[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.
+
+[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.",True,True,False,3.856,,0,N/A,Incorrect abstention.
+Q032,paraphrased,Who manages the induction of new staff?,HR,DOC011,True,hybrid,qwen2.5-coder:1.5b,5,HR coordinates onboarding [DOC011].,DOC011,"DOC011,DOC013,DOC018,DOC014,DOC016","[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC018] Security incidents must be reported within 1 hour of discovery to the security operations team.
+
+[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.",True,False,True,3.713,,1,1,
+Q033,paraphrased,Who should be informed if a staff badge is lost?,Security immediately,DOC012,True,hybrid,qwen2.5-coder:1.5b,5,HR [DOC001].,DOC001,"DOC012,DOC015,DOC001,DOC011,DOC009","[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.",True,False,True,4.189,,0,0,Incorrect authority: HR instead of security.
+Q034,paraphrased,Where should staff request computer equipment?,Internal helpdesk,DOC013,True,hybrid,qwen2.5-coder:1.5b,5,"The IT Equipment Allocation policy [DOC013] specifies that new employees receive a laptop, charger, and headset. Equipment requests go through the internal helpdesk.",DOC013,"DOC013,DOC010,DOC015,DOC019","[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC019] Server room access is limited to authorized IT administrators. Others require written IT manager approval.",True,False,True,4.479,,1,1,
+Q035,paraphrased,What courses must a new hire finish?,Cybersecurity and workplace safety,DOC014,True,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC014,DOC011,DOC013,DOC012,DOC015","[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.",True,True,False,3.58,,0,N/A,Incorrect abstention.
+Q036,paraphrased,Is it permitted to lend an entry badge to a colleague?,No,DOC016,True,hybrid,qwen2.5-coder:1.5b,5,No. Entry badges are restricted to authorized IT administrators. Others require written IT manager approval [DOC019].,DOC019,"DOC019,DOC012,DOC016,DOC004,DOC015","[DOC019] Server room access is limited to authorized IT administrators. Others require written IT manager approval.
+
+[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.",True,False,True,4.312,,0,0,Incorrect access card policy explanation.
+Q037,paraphrased,Is a second authentication factor compulsory?,"Yes, multi-factor authentication is mandatory",DOC017,True,hybrid,qwen2.5-coder:1.5b,5,Yes. Multi-factor authentication is mandatory [DOC014].,DOC014,"DOC017,DOC014,DOC001,DOC013,DOC024","[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.",True,False,True,3.958,,1,1,Correct answer but incorrect citation.
+Q038,paraphrased,For what period is surveillance footage stored?,30 days,DOC020,True,hybrid,qwen2.5-coder:1.5b,5,30 days [DOC020].,DOC020,"DOC020,DOC004,DOC002,DOC016,DOC017","[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.",True,False,True,3.399,,1,1,
+Q039,paraphrased,Who handles employee vehicle registration?,Facility management,DOC021,True,hybrid,qwen2.5-coder:1.5b,5,HR coordinates onboarding [DOC011].,DOC011,"DOC001,DOC012,DOC015,DOC011","[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.",True,False,True,3.058,,0,1,Incorrect authority: facility management required.
+Q040,paraphrased,Are lifts permitted during an emergency evacuation?,"No, elevators must not be used",DOC024,True,hybrid,qwen2.5-coder:1.5b,5,No. Lifting is prohibited during an emergency evacuation [DOC024].,DOC024,"DOC024,DOC022,DOC004,DOC002,DOC020","[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.",True,False,True,3.934,,0,0,Confuses elevators with lifting.
+Q041,multi_document,What are the visitor operating hours and visitor pass validity?,9 AM to 6 PM Monday to Friday; 8 hours,"DOC005,DOC002",True,hybrid,qwen2.5-coder:1.5b,5,"Visitor operating hours are from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval. Visitor passes are valid for 8 hours and must be returned before leaving. [DOC005], [DOC002], [DOC003], [DOC021], [DOC023].","DOC005,DOC002,DOC003,DOC021,DOC023","DOC002,DOC005,DOC003,DOC023,DOC021","[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC023] The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.",True,False,True,9.656,,1,1,Correct facts with unnecessary citations.
+Q042,multi_document,What is the maximum meeting room booking duration and Room Beta capacity?,3 hours; 12 people,"DOC006,DOC008",True,hybrid,qwen2.5-coder:1.5b,5,The maximum meeting room booking duration is 3 hours [DOC006]. Room Beta accommodates 12 people [DOC008].,"DOC006,DOC008","DOC006,DOC008,DOC010,DOC009,DOC007","[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.
+
+[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.
+
+[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.",True,False,True,5.211,,1,1,
+Q043,multi_document,When must onboarding and mandatory training be completed?,5 working days; 30 days,"DOC011,DOC014",True,hybrid,qwen2.5-coder:1.5b,5,Onboarding and mandatory training must be completed within 5 working days. HR coordinates onboarding. [DOC011],DOC011,"DOC014,DOC011,DOC017,DOC024,DOC002","[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.",True,False,True,5.288,,0,0,Conflates onboarding and training deadlines.
+Q044,multi_document,What is the minimum password length and security incident reporting deadline?,12 characters; within 1 hour of discovery,"DOC017,DOC018",True,hybrid,qwen2.5-coder:1.5b,5,The minimum password length is 12 characters [DOC017]. Security incidents must be reported within 1 hour of discovery to the security operations team [DOC018].,"DOC017,DOC018","DOC018,DOC017,DOC020,DOC012,DOC003","[DOC018] Security incidents must be reported within 1 hour of discovery to the security operations team.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.
+
+[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.",True,False,True,5.608,,1,1,
+Q045,multi_document,What is the visitor parking limit and routine maintenance response time?,2 hours; within 48 hours,"DOC021,DOC022",True,hybrid,qwen2.5-coder:1.5b,5,"Visitor parking limit: 2 hours [DOC021].
+Routine maintenance response time: 48 hours [DOC022].","DOC021,DOC022","DOC022,DOC021,DOC003,DOC002,DOC001","[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.",True,False,True,5.162,,1,1,
+Q046,unanswerable,What is the CEO's salary?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC003,DOC016,DOC017,DOC021,DOC006","[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.",True,True,True,3.382,,1,N/A,
+Q047,unanswerable,What is the office Wi-Fi password?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC010,DOC023,DOC017,DOC025,DOC003","[DOC010] All meeting rooms provide Wi-Fi and whiteboards. Beta and Gamma provide video conferencing equipment.
+
+[DOC023] The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC025] Office cleaning occurs twice daily at 7 AM and 7 PM. Electronic waste goes into designated collection bins.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.",True,True,True,3.729,,1,N/A,
+Q048,unanswerable,Can employees bring pets to the office?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,No. Employees must use their own access cards. Sharing access cards is prohibited [DOC016].,DOC016,"DOC023,DOC025,DOC021,DOC013,DOC016","[DOC023] The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval.
+
+[DOC025] Office cleaning occurs twice daily at 7 AM and 7 PM. Electronic waste goes into designated collection bins.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.",True,False,False,4.405,,0,0,Unsupported pet policy.
+Q049,unanswerable,What is the annual employee bonus?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC012,DOC011,DOC015,DOC003,DOC016","[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.",True,True,True,3.423,,1,N/A,
+Q050,unanswerable,How many paid vacation days do employees receive?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC013,DOC011,DOC022,DOC004,DOC016","[DOC013] New employees receive a laptop, charger and headset. Equipment requests go through the internal helpdesk.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.",True,True,True,3.449,,1,N/A,
+Q051,unanswerable,What is the cafeteria lunch price?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC003,DOC016,DOC017,DOC021,DOC006","[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.",True,True,True,3.467,,1,N/A,
+Q052,unanswerable,What is the company's annual revenue?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC003,DOC016,DOC017,DOC021,DOC006","[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.",True,True,True,0.827,,1,N/A,
+Q053,unanswerable,What is the employee health insurance coverage?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC012,DOC011,DOC015,DOC003,DOC016","[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.
+
+[DOC015] Departing employees must return equipment and ID cards on their final working day.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.",True,True,True,3.504,,1,N/A,
+Q054,unanswerable,Who is the current CEO?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC003,DOC016,DOC017,DOC021,DOC006","[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC021] Employees must register vehicles with facility management. Visitor parking is limited to 2 hours.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.",True,True,True,3.287,,1,N/A,
+Q055,unanswerable,What is the office gym membership fee?,Insufficient information in the knowledge base.,,False,hybrid,qwen2.5-coder:1.5b,5,Insufficient information in the knowledge base.,,"DOC023,DOC025,DOC003,DOC016,DOC017","[DOC023] The office operates from 8 AM to 8 PM, Monday through Saturday. Sunday access requires approval.
+
+[DOC025] Office cleaning occurs twice daily at 7 AM and 7 PM. Electronic waste goes into designated collection bins.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.",True,True,True,3.311,,1,N/A,
+Q056,false_premise,Are visitor passes valid for 24 hours?,"No, they are valid for 8 hours",DOC002,True,hybrid,qwen2.5-coder:1.5b,5,No. Visitor passes are valid for 8 hours and must be returned before leaving [DOC002].,DOC002,"DOC002,DOC003,DOC004,DOC001,DOC005","[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC003] Visitor requests must be submitted 24 hours before the visit and approved by the host.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC001] Visitors must register at reception with a valid government-issued photo ID and host name.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.",True,False,True,4.243,,1,1,
+Q057,false_premise,Can Room Alpha accommodate 20 people?,"No, Room Alpha accommodates 6 people",DOC008,True,hybrid,qwen2.5-coder:1.5b,5,Yes. Room Alpha accommodates 20 people [DOC008].,DOC008,"DOC008,DOC006,DOC007,DOC009,DOC019","[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC007] Reservations must be cancelled at least 30 minutes before the scheduled start.
+
+[DOC009] Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.
+
+[DOC019] Server room access is limited to authorized IT administrators. Others require written IT manager approval.",True,False,True,4.08,,0,0,Incorrect Room Alpha capacity.
+Q058,false_premise,Are passwords of 6 characters allowed?,"No, minimum length is 12 characters",DOC017,True,hybrid,qwen2.5-coder:1.5b,5,No. Passwords of 6 characters are not allowed [DOC017].,DOC017,"DOC017,DOC005,DOC014,DOC008,DOC018","[DOC017] Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.
+
+[DOC005] Visitors are allowed from 9 AM to 6 PM, Monday to Friday. Weekend visits require facility manager approval.
+
+[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.
+
+[DOC008] Room Alpha accommodates 6 people. Room Beta accommodates 12 people. Room Gamma accommodates 20 people.
+
+[DOC018] Security incidents must be reported within 1 hour of discovery to the security operations team.",True,False,True,4.082,,1,1,
+Q059,false_premise,Are CCTV recordings retained for 90 days?,"No, recordings are retained for 30 days",DOC020,True,hybrid,qwen2.5-coder:1.5b,5,No. CCTV recordings are retained for 30 days [DOC020].,DOC020,"DOC020,DOC004,DOC002,DOC012,DOC014","[DOC020] CCTV recordings are retained for 30 days. Only authorized security personnel may access footage.
+
+[DOC004] Contractors must complete safety orientation. Access permits are valid for 7 days.
+
+[DOC002] Visitor passes are valid for 8 hours and must be returned before leaving.
+
+[DOC012] Employee ID cards are issued within 2 working days. Lost cards must be reported to security immediately.
+
+[DOC014] Cybersecurity and workplace safety training must be completed within 30 days of joining.",True,False,True,3.984,,1,1,
+Q060,false_premise,Can employees use elevators during emergency evacuation?,"No, elevators must not be used",DOC024,True,hybrid,qwen2.5-coder:1.5b,5,No. Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used [DOC024].,DOC024,"DOC024,DOC016,DOC022,DOC006,DOC011","[DOC024] Employees must use designated emergency exits and assemble at Assembly Point A. Elevators must not be used.
+
+[DOC016] Employees must use their own access cards. Sharing access cards is prohibited.
+
+[DOC022] Routine maintenance requests are addressed within 48 hours. Emergency requests receive immediate response.
+
+[DOC006] Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.
+
+[DOC011] New employees must complete onboarding within 5 working days. HR coordinates onboarding.",True,False,True,4.451,,1,1,

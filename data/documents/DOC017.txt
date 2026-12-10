@@ -1,0 +1,4 @@
+Document ID: DOC017
+Title: Password Security
+
+Passwords must contain at least 12 characters. Multi-factor authentication is mandatory.

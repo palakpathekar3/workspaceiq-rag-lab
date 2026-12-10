@@ -1,0 +1,4 @@
+Document ID: DOC006
+Title: Meeting Room Booking
+
+Meeting rooms can be booked 14 days in advance. Maximum booking duration is 3 hours.

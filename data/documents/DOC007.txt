@@ -1,0 +1,4 @@
+Document ID: DOC007
+Title: Meeting Room Cancellation
+
+Reservations must be cancelled at least 30 minutes before the scheduled start.

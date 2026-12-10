@@ -1,0 +1,151 @@
+question_id,category,question,method,expected_docs,retrieved_docs,hit_at_1,hit_at_3,hit_at_5,reciprocal_rank,evidence_recall,all_evidence_found
+Q001,direct,What identification must visitors provide?,tfidf,DOC001,"DOC010,DOC001,DOC005",0,1,1,0.5,1.0,1
+Q002,direct,How long are visitor passes valid?,tfidf,DOC002,"DOC002,DOC001,DOC003,DOC004,DOC021",1,1,1,1.0,1.0,1
+Q003,direct,How early must visitor requests be submitted?,tfidf,DOC003,"DOC003,DOC022,DOC002,DOC013,DOC001",1,1,1,1.0,1.0,1
+Q004,direct,How long are contractor permits valid?,tfidf,DOC004,"DOC004,DOC002,DOC001",1,1,1,1.0,1.0,1
+Q005,direct,What are the visitor operating hours?,tfidf,DOC005,"DOC005,DOC023,DOC002,DOC003,DOC021",1,1,1,1.0,1.0,1
+Q006,direct,How far in advance can meeting rooms be booked?,tfidf,DOC006,"DOC006,DOC009,DOC010,DOC007,DOC008",1,1,1,1.0,1.0,1
+Q007,direct,When must meeting room reservations be cancelled?,tfidf,DOC007,"DOC007,DOC009,DOC006,DOC008,DOC010",1,1,1,1.0,1.0,1
+Q008,direct,How many people can Room Gamma accommodate?,tfidf,DOC008,"DOC008,DOC010,DOC007,DOC009,DOC006",1,1,1,1.0,1.0,1
+Q009,direct,When are meeting rooms released after a no-show?,tfidf,DOC009,"DOC009,DOC006,DOC010,DOC007,DOC008",1,1,1,1.0,1.0,1
+Q010,direct,Which rooms provide video conferencing equipment?,tfidf,DOC010,"DOC010,DOC013,DOC009,DOC015,DOC006",1,1,1,1.0,1.0,1
+Q011,direct,When must employee onboarding be completed?,tfidf,DOC011,"DOC011,DOC014,DOC012,DOC015",1,1,1,1.0,1.0,1
+Q012,direct,When are employee ID cards issued?,tfidf,DOC012,"DOC012,DOC015,DOC001,DOC016,DOC011",1,1,1,1.0,1.0,1
+Q013,direct,What equipment do new employees receive?,tfidf,DOC013,"DOC013,DOC011,DOC015,DOC010,DOC022",1,1,1,1.0,1.0,1
+Q014,direct,When must mandatory training be completed?,tfidf,DOC014,"DOC014,DOC017",1,1,1,1.0,1.0,1
+Q015,direct,When must departing employees return equipment?,tfidf,DOC015,"DOC015,DOC013,DOC010,DOC016,DOC021",1,1,1,1.0,1.0,1
+Q016,direct,Can employees share access cards?,tfidf,DOC016,"DOC016,DOC012,DOC015,DOC004,DOC019",1,1,1,1.0,1.0,1
+Q017,direct,What is the minimum password length?,tfidf,DOC017,DOC017,1,1,1,1.0,1.0,1
+Q018,direct,When must security incidents be reported?,tfidf,DOC018,"DOC018,DOC012,DOC017,DOC020",1,1,1,1.0,1.0,1
+Q019,direct,Who is normally authorized to access the server room?,tfidf,DOC019,"DOC019,DOC020,DOC016,DOC004,DOC008",1,1,1,1.0,1.0,1
+Q020,direct,How long are CCTV recordings retained?,tfidf,DOC020,DOC020,1,1,1,1.0,1.0,1
+Q021,direct,How long can visitors use parking?,tfidf,DOC021,"DOC021,DOC016,DOC001,DOC024,DOC005",1,1,1,1.0,1.0,1
+Q022,direct,How quickly are routine maintenance requests addressed?,tfidf,DOC022,"DOC022,DOC003,DOC013",1,1,1,1.0,1.0,1
+Q023,direct,What are the office operating hours?,tfidf,DOC023,"DOC023,DOC005,DOC025,DOC002,DOC003",1,1,1,1.0,1.0,1
+Q024,direct,Where should employees assemble during emergencies?,tfidf,DOC024,"DOC024,DOC016,DOC015,DOC021,DOC011",1,1,1,1.0,1.0,1
+Q025,direct,When does office cleaning occur?,tfidf,DOC025,"DOC025,DOC023",1,1,1,1.0,1.0,1
+Q026,paraphrased,What is the lifetime of a guest badge?,tfidf,DOC002,,0,0,0,0.0,0.0,0
+Q027,paraphrased,How much notice is needed before inviting a guest?,tfidf,DOC003,,0,0,0,0.0,0.0,0
+Q028,paraphrased,For how many days may an external worker use a permit?,tfidf,DOC004,"DOC016,DOC024,DOC004,DOC014,DOC011",0,1,1,0.3333333333333333,1.0,1
+Q029,paraphrased,What is the longest conference room reservation allowed?,tfidf,DOC006,"DOC005,DOC008,DOC007,DOC009,DOC006",0,0,1,0.2,1.0,1
+Q030,paraphrased,Which space can seat a group of twelve?,tfidf,DOC008,,0,0,0,0.0,0.0,0
+Q031,paraphrased,How long will an unused room reservation be held?,tfidf,DOC009,"DOC008,DOC007,DOC009,DOC006,DOC019",0,1,1,0.3333333333333333,1.0,1
+Q032,paraphrased,Who manages the induction of new staff?,tfidf,DOC011,"DOC011,DOC013",1,1,1,1.0,1.0,1
+Q033,paraphrased,Who should be informed if a staff badge is lost?,tfidf,DOC012,DOC012,1,1,1,1.0,1.0,1
+Q034,paraphrased,Where should staff request computer equipment?,tfidf,DOC013,"DOC013,DOC010,DOC015",1,1,1,1.0,1.0,1
+Q035,paraphrased,What courses must a new hire finish?,tfidf,DOC014,"DOC011,DOC013",0,0,0,0.0,0.0,0
+Q036,paraphrased,Is it permitted to lend an entry badge to a colleague?,tfidf,DOC016,,0,0,0,0.0,0.0,0
+Q037,paraphrased,Is a second authentication factor compulsory?,tfidf,DOC017,DOC017,1,1,1,1.0,1.0,1
+Q038,paraphrased,For what period is surveillance footage stored?,tfidf,DOC020,DOC020,1,1,1,1.0,1.0,1
+Q039,paraphrased,Who handles employee vehicle registration?,tfidf,DOC021,"DOC001,DOC012,DOC015,DOC011",0,0,0,0.0,0.0,0
+Q040,paraphrased,Are lifts permitted during an emergency evacuation?,tfidf,DOC024,"DOC024,DOC022",1,1,1,1.0,1.0,1
+Q041,multi_document,What are the visitor operating hours and visitor pass validity?,tfidf,"DOC005,DOC002","DOC002,DOC005,DOC023,DOC003,DOC021",1,1,1,1.0,1.0,1
+Q042,multi_document,What is the maximum meeting room booking duration and Room Beta capacity?,tfidf,"DOC006,DOC008","DOC006,DOC008,DOC010,DOC009,DOC007",1,1,1,1.0,1.0,1
+Q043,multi_document,When must onboarding and mandatory training be completed?,tfidf,"DOC011,DOC014","DOC014,DOC011,DOC017",1,1,1,1.0,1.0,1
+Q044,multi_document,What is the minimum password length and security incident reporting deadline?,tfidf,"DOC017,DOC018","DOC018,DOC017,DOC020,DOC012",1,1,1,1.0,1.0,1
+Q045,multi_document,What is the visitor parking limit and routine maintenance response time?,tfidf,"DOC021,DOC022","DOC022,DOC021,DOC002,DOC003,DOC001",1,1,1,1.0,1.0,1
+Q056,false_premise,Are visitor passes valid for 24 hours?,tfidf,DOC002,"DOC002,DOC003,DOC001,DOC021,DOC005",1,1,1,1.0,1.0,1
+Q057,false_premise,Can Room Alpha accommodate 20 people?,tfidf,DOC008,"DOC008,DOC007,DOC009,DOC006,DOC019",1,1,1,1.0,1.0,1
+Q058,false_premise,Are passwords of 6 characters allowed?,tfidf,DOC017,"DOC017,DOC005",1,1,1,1.0,1.0,1
+Q059,false_premise,Are CCTV recordings retained for 90 days?,tfidf,DOC020,"DOC020,DOC004,DOC014,DOC011,DOC006",1,1,1,1.0,1.0,1
+Q060,false_premise,Can employees use elevators during emergency evacuation?,tfidf,DOC024,"DOC024,DOC016,DOC022,DOC015,DOC021",1,1,1,1.0,1.0,1
+Q001,direct,What identification must visitors provide?,bm25,DOC001,"DOC010,DOC001,DOC005,DOC024,DOC004",0,1,1,0.5,1.0,1
+Q002,direct,How long are visitor passes valid?,bm25,DOC002,"DOC002,DOC001,DOC004,DOC005,DOC003",1,1,1,1.0,1.0,1
+Q003,direct,How early must visitor requests be submitted?,bm25,DOC003,"DOC003,DOC002,DOC022,DOC021,DOC001",1,1,1,1.0,1.0,1
+Q004,direct,How long are contractor permits valid?,bm25,DOC004,"DOC004,DOC002,DOC001,DOC022,DOC020",1,1,1,1.0,1.0,1
+Q005,direct,What are the visitor operating hours?,bm25,DOC005,"DOC005,DOC003,DOC023,DOC002,DOC021",1,1,1,1.0,1.0,1
+Q006,direct,How far in advance can meeting rooms be booked?,bm25,DOC006,"DOC006,DOC009,DOC010,DOC007,DOC008",1,1,1,1.0,1.0,1
+Q007,direct,When must meeting room reservations be cancelled?,bm25,DOC007,"DOC007,DOC006,DOC008,DOC009,DOC010",1,1,1,1.0,1.0,1
+Q008,direct,How many people can Room Gamma accommodate?,bm25,DOC008,"DOC008,DOC006,DOC010,DOC007,DOC009",1,1,1,1.0,1.0,1
+Q009,direct,When are meeting rooms released after a no-show?,bm25,DOC009,"DOC009,DOC006,DOC010,DOC001,DOC013",1,1,1,1.0,1.0,1
+Q010,direct,Which rooms provide video conferencing equipment?,bm25,DOC010,"DOC010,DOC013,DOC015,DOC006,DOC009",1,1,1,1.0,1.0,1
+Q011,direct,When must employee onboarding be completed?,bm25,DOC011,"DOC011,DOC014,DOC012,DOC015,DOC024",1,1,1,1.0,1.0,1
+Q012,direct,When are employee ID cards issued?,bm25,DOC012,"DOC012,DOC015,DOC001,DOC016,DOC011",1,1,1,1.0,1.0,1
+Q013,direct,What equipment do new employees receive?,bm25,DOC013,"DOC013,DOC011,DOC015,DOC010,DOC022",1,1,1,1.0,1.0,1
+Q014,direct,When must mandatory training be completed?,bm25,DOC014,"DOC014,DOC017,DOC024,DOC007,DOC002",1,1,1,1.0,1.0,1
+Q015,direct,When must departing employees return equipment?,bm25,DOC015,"DOC015,DOC013,DOC010,DOC024,DOC011",1,1,1,1.0,1.0,1
+Q016,direct,Can employees share access cards?,bm25,DOC016,"DOC016,DOC015,DOC012,DOC006,DOC004",1,1,1,1.0,1.0,1
+Q017,direct,What is the minimum password length?,bm25,DOC017,"DOC017,DOC003,DOC016,DOC021,DOC006",1,1,1,1.0,1.0,1
+Q018,direct,When must security incidents be reported?,bm25,DOC018,"DOC018,DOC012,DOC017,DOC020,DOC024",1,1,1,1.0,1.0,1
+Q019,direct,Who is normally authorized to access the server room?,bm25,DOC019,"DOC019,DOC016,DOC020,DOC023,DOC021",1,1,1,1.0,1.0,1
+Q020,direct,How long are CCTV recordings retained?,bm25,DOC020,"DOC020,DOC004,DOC022,DOC002,DOC009",1,1,1,1.0,1.0,1
+Q021,direct,How long can visitors use parking?,bm25,DOC021,"DOC021,DOC006,DOC016,DOC001,DOC024",1,1,1,1.0,1.0,1
+Q022,direct,How quickly are routine maintenance requests addressed?,bm25,DOC022,"DOC022,DOC003,DOC013,DOC004,DOC002",1,1,1,1.0,1.0,1
+Q023,direct,What are the office operating hours?,bm25,DOC023,"DOC023,DOC005,DOC003,DOC025,DOC009",1,1,1,1.0,1.0,1
+Q024,direct,Where should employees assemble during emergencies?,bm25,DOC024,"DOC024,DOC011,DOC016,DOC015,DOC021",1,1,1,1.0,1.0,1
+Q025,direct,When does office cleaning occur?,bm25,DOC025,"DOC025,DOC023",1,1,1,1.0,1.0,1
+Q026,paraphrased,What is the lifetime of a guest badge?,bm25,DOC002,"DOC018,DOC013,DOC014,DOC001,DOC024",0,0,0,0.0,0.0,0
+Q027,paraphrased,How much notice is needed before inviting a guest?,bm25,DOC003,"DOC007,DOC002,DOC001,DOC003,DOC013",0,0,1,0.25,1.0,1
+Q028,paraphrased,For how many days may an external worker use a permit?,bm25,DOC004,"DOC020,DOC024,DOC004,DOC016,DOC002",0,1,1,0.3333333333333333,1.0,1
+Q029,paraphrased,What is the longest conference room reservation allowed?,bm25,DOC006,"DOC005,DOC006,DOC019,DOC007,DOC009",0,1,1,0.5,1.0,1
+Q030,paraphrased,Which space can seat a group of twelve?,bm25,DOC008,"DOC006,DOC014,DOC018,DOC001,DOC013",0,0,0,0.0,0.0,0
+Q031,paraphrased,How long will an unused room reservation be held?,bm25,DOC009,"DOC008,DOC007,DOC006,DOC009,DOC010",0,0,1,0.25,1.0,1
+Q032,paraphrased,Who manages the induction of new staff?,bm25,DOC011,"DOC013,DOC018,DOC011,DOC014,DOC003",0,1,1,0.3333333333333333,1.0,1
+Q033,paraphrased,Who should be informed if a staff badge is lost?,bm25,DOC012,"DOC012,DOC009,DOC024,DOC006,DOC001",1,1,1,1.0,1.0,1
+Q034,paraphrased,Where should staff request computer equipment?,bm25,DOC013,"DOC010,DOC013,DOC015",0,1,1,0.5,1.0,1
+Q035,paraphrased,What courses must a new hire finish?,bm25,DOC014,"DOC013,DOC011,DOC024,DOC001,DOC004",0,0,0,0.0,0.0,0
+Q036,paraphrased,Is it permitted to lend an entry badge to a colleague?,bm25,DOC016,"DOC019,DOC013,DOC021,DOC005,DOC018",0,0,0,0.0,0.0,0
+Q037,paraphrased,Is a second authentication factor compulsory?,bm25,DOC017,"DOC017,DOC001,DOC013,DOC024,DOC016",1,1,1,1.0,1.0,1
+Q038,paraphrased,For what period is surveillance footage stored?,bm25,DOC020,"DOC020,DOC004,DOC002,DOC016,DOC017",1,1,1,1.0,1.0,1
+Q039,paraphrased,Who handles employee vehicle registration?,bm25,DOC021,"DOC001,DOC012,DOC011,DOC015",0,0,0,0.0,0.0,0
+Q040,paraphrased,Are lifts permitted during an emergency evacuation?,bm25,DOC024,"DOC024,DOC022,DOC004,DOC002,DOC020",1,1,1,1.0,1.0,1
+Q041,multi_document,What are the visitor operating hours and visitor pass validity?,bm25,"DOC005,DOC002","DOC002,DOC003,DOC005,DOC023,DOC021",1,1,1,1.0,1.0,1
+Q042,multi_document,What is the maximum meeting room booking duration and Room Beta capacity?,bm25,"DOC006,DOC008","DOC006,DOC008,DOC010,DOC009,DOC007",1,1,1,1.0,1.0,1
+Q043,multi_document,When must onboarding and mandatory training be completed?,bm25,"DOC011,DOC014","DOC014,DOC011,DOC017,DOC024,DOC002",1,1,1,1.0,1.0,1
+Q044,multi_document,What is the minimum password length and security incident reporting deadline?,bm25,"DOC017,DOC018","DOC018,DOC017,DOC003,DOC013,DOC020",1,1,1,1.0,1.0,1
+Q045,multi_document,What is the visitor parking limit and routine maintenance response time?,bm25,"DOC021,DOC022","DOC022,DOC021,DOC003,DOC002,DOC001",1,1,1,1.0,1.0,1
+Q056,false_premise,Are visitor passes valid for 24 hours?,bm25,DOC002,"DOC002,DOC003,DOC004,DOC001,DOC020",1,1,1,1.0,1.0,1
+Q057,false_premise,Can Room Alpha accommodate 20 people?,bm25,DOC008,"DOC008,DOC006,DOC007,DOC009,DOC010",1,1,1,1.0,1.0,1
+Q058,false_premise,Are passwords of 6 characters allowed?,bm25,DOC017,"DOC017,DOC005,DOC014,DOC008,DOC018",1,1,1,1.0,1.0,1
+Q059,false_premise,Are CCTV recordings retained for 90 days?,bm25,DOC020,"DOC020,DOC004,DOC002,DOC012,DOC011",1,1,1,1.0,1.0,1
+Q060,false_premise,Can employees use elevators during emergency evacuation?,bm25,DOC024,"DOC024,DOC016,DOC006,DOC022,DOC011",1,1,1,1.0,1.0,1
+Q001,direct,What identification must visitors provide?,hybrid,DOC001,"DOC010,DOC001,DOC005,DOC024,DOC004",0,1,1,0.5,1.0,1
+Q002,direct,How long are visitor passes valid?,hybrid,DOC002,"DOC002,DOC001,DOC004,DOC003,DOC005",1,1,1,1.0,1.0,1
+Q003,direct,How early must visitor requests be submitted?,hybrid,DOC003,"DOC003,DOC022,DOC002,DOC013,DOC021",1,1,1,1.0,1.0,1
+Q004,direct,How long are contractor permits valid?,hybrid,DOC004,"DOC004,DOC002,DOC001,DOC022,DOC020",1,1,1,1.0,1.0,1
+Q005,direct,What are the visitor operating hours?,hybrid,DOC005,"DOC005,DOC023,DOC003,DOC002,DOC021",1,1,1,1.0,1.0,1
+Q006,direct,How far in advance can meeting rooms be booked?,hybrid,DOC006,"DOC006,DOC009,DOC010,DOC007,DOC008",1,1,1,1.0,1.0,1
+Q007,direct,When must meeting room reservations be cancelled?,hybrid,DOC007,"DOC007,DOC006,DOC009,DOC008,DOC010",1,1,1,1.0,1.0,1
+Q008,direct,How many people can Room Gamma accommodate?,hybrid,DOC008,"DOC008,DOC010,DOC006,DOC007,DOC009",1,1,1,1.0,1.0,1
+Q009,direct,When are meeting rooms released after a no-show?,hybrid,DOC009,"DOC009,DOC006,DOC010,DOC007,DOC008",1,1,1,1.0,1.0,1
+Q010,direct,Which rooms provide video conferencing equipment?,hybrid,DOC010,"DOC010,DOC013,DOC015,DOC009,DOC006",1,1,1,1.0,1.0,1
+Q011,direct,When must employee onboarding be completed?,hybrid,DOC011,"DOC011,DOC014,DOC012,DOC015,DOC024",1,1,1,1.0,1.0,1
+Q012,direct,When are employee ID cards issued?,hybrid,DOC012,"DOC012,DOC015,DOC001,DOC016,DOC011",1,1,1,1.0,1.0,1
+Q013,direct,What equipment do new employees receive?,hybrid,DOC013,"DOC013,DOC011,DOC015,DOC010,DOC022",1,1,1,1.0,1.0,1
+Q014,direct,When must mandatory training be completed?,hybrid,DOC014,"DOC014,DOC017,DOC024,DOC007,DOC002",1,1,1,1.0,1.0,1
+Q015,direct,When must departing employees return equipment?,hybrid,DOC015,"DOC015,DOC013,DOC010,DOC016,DOC011",1,1,1,1.0,1.0,1
+Q016,direct,Can employees share access cards?,hybrid,DOC016,"DOC016,DOC015,DOC012,DOC004,DOC019",1,1,1,1.0,1.0,1
+Q017,direct,What is the minimum password length?,hybrid,DOC017,"DOC017,DOC003,DOC016,DOC021,DOC006",1,1,1,1.0,1.0,1
+Q018,direct,When must security incidents be reported?,hybrid,DOC018,"DOC018,DOC012,DOC017,DOC020,DOC024",1,1,1,1.0,1.0,1
+Q019,direct,Who is normally authorized to access the server room?,hybrid,DOC019,"DOC019,DOC020,DOC016,DOC023,DOC004",1,1,1,1.0,1.0,1
+Q020,direct,How long are CCTV recordings retained?,hybrid,DOC020,"DOC020,DOC004,DOC022,DOC002,DOC009",1,1,1,1.0,1.0,1
+Q021,direct,How long can visitors use parking?,hybrid,DOC021,"DOC021,DOC016,DOC001,DOC024,DOC005",1,1,1,1.0,1.0,1
+Q022,direct,How quickly are routine maintenance requests addressed?,hybrid,DOC022,"DOC022,DOC003,DOC013,DOC004,DOC002",1,1,1,1.0,1.0,1
+Q023,direct,What are the office operating hours?,hybrid,DOC023,"DOC023,DOC005,DOC003,DOC025,DOC002",1,1,1,1.0,1.0,1
+Q024,direct,Where should employees assemble during emergencies?,hybrid,DOC024,"DOC024,DOC016,DOC015,DOC011,DOC021",1,1,1,1.0,1.0,1
+Q025,direct,When does office cleaning occur?,hybrid,DOC025,"DOC025,DOC023",1,1,1,1.0,1.0,1
+Q026,paraphrased,What is the lifetime of a guest badge?,hybrid,DOC002,"DOC018,DOC013,DOC014,DOC001,DOC024",0,0,0,0.0,0.0,0
+Q027,paraphrased,How much notice is needed before inviting a guest?,hybrid,DOC003,"DOC007,DOC002,DOC001,DOC003,DOC013",0,0,1,0.25,1.0,1
+Q028,paraphrased,For how many days may an external worker use a permit?,hybrid,DOC004,"DOC024,DOC020,DOC016,DOC004,DOC014",0,0,1,0.25,1.0,1
+Q029,paraphrased,What is the longest conference room reservation allowed?,hybrid,DOC006,"DOC005,DOC008,DOC007,DOC009,DOC006",0,0,1,0.2,1.0,1
+Q030,paraphrased,Which space can seat a group of twelve?,hybrid,DOC008,"DOC006,DOC014,DOC018,DOC001,DOC013",0,0,0,0.0,0.0,0
+Q031,paraphrased,How long will an unused room reservation be held?,hybrid,DOC009,"DOC008,DOC007,DOC006,DOC009,DOC019",0,0,1,0.25,1.0,1
+Q032,paraphrased,Who manages the induction of new staff?,hybrid,DOC011,"DOC013,DOC011,DOC018,DOC014,DOC003",0,1,1,0.5,1.0,1
+Q033,paraphrased,Who should be informed if a staff badge is lost?,hybrid,DOC012,"DOC012,DOC009,DOC024,DOC006,DOC001",1,1,1,1.0,1.0,1
+Q034,paraphrased,Where should staff request computer equipment?,hybrid,DOC013,"DOC013,DOC010,DOC015",1,1,1,1.0,1.0,1
+Q035,paraphrased,What courses must a new hire finish?,hybrid,DOC014,"DOC013,DOC011,DOC024,DOC001,DOC004",0,0,0,0.0,0.0,0
+Q036,paraphrased,Is it permitted to lend an entry badge to a colleague?,hybrid,DOC016,"DOC019,DOC013,DOC021,DOC005,DOC018",0,0,0,0.0,0.0,0
+Q037,paraphrased,Is a second authentication factor compulsory?,hybrid,DOC017,"DOC017,DOC001,DOC013,DOC024,DOC016",1,1,1,1.0,1.0,1
+Q038,paraphrased,For what period is surveillance footage stored?,hybrid,DOC020,"DOC020,DOC004,DOC002,DOC016,DOC017",1,1,1,1.0,1.0,1
+Q039,paraphrased,Who handles employee vehicle registration?,hybrid,DOC021,"DOC001,DOC012,DOC015,DOC011",0,0,0,0.0,0.0,0
+Q040,paraphrased,Are lifts permitted during an emergency evacuation?,hybrid,DOC024,"DOC024,DOC022,DOC004,DOC002,DOC020",1,1,1,1.0,1.0,1
+Q041,multi_document,What are the visitor operating hours and visitor pass validity?,hybrid,"DOC005,DOC002","DOC002,DOC005,DOC003,DOC023,DOC021",1,1,1,1.0,1.0,1
+Q042,multi_document,What is the maximum meeting room booking duration and Room Beta capacity?,hybrid,"DOC006,DOC008","DOC006,DOC008,DOC010,DOC009,DOC007",1,1,1,1.0,1.0,1
+Q043,multi_document,When must onboarding and mandatory training be completed?,hybrid,"DOC011,DOC014","DOC014,DOC011,DOC017,DOC024,DOC002",1,1,1,1.0,1.0,1
+Q044,multi_document,What is the minimum password length and security incident reporting deadline?,hybrid,"DOC017,DOC018","DOC018,DOC017,DOC020,DOC012,DOC003",1,1,1,1.0,1.0,1
+Q045,multi_document,What is the visitor parking limit and routine maintenance response time?,hybrid,"DOC021,DOC022","DOC022,DOC021,DOC003,DOC002,DOC001",1,1,1,1.0,1.0,1
+Q056,false_premise,Are visitor passes valid for 24 hours?,hybrid,DOC002,"DOC002,DOC003,DOC004,DOC001,DOC005",1,1,1,1.0,1.0,1
+Q057,false_premise,Can Room Alpha accommodate 20 people?,hybrid,DOC008,"DOC008,DOC006,DOC007,DOC009,DOC019",1,1,1,1.0,1.0,1
+Q058,false_premise,Are passwords of 6 characters allowed?,hybrid,DOC017,"DOC017,DOC005,DOC014,DOC008,DOC018",1,1,1,1.0,1.0,1
+Q059,false_premise,Are CCTV recordings retained for 90 days?,hybrid,DOC020,"DOC020,DOC004,DOC002,DOC012,DOC014",1,1,1,1.0,1.0,1
+Q060,false_premise,Can employees use elevators during emergency evacuation?,hybrid,DOC024,"DOC024,DOC016,DOC022,DOC006,DOC011",1,1,1,1.0,1.0,1

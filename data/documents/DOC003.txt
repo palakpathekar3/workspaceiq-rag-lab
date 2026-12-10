@@ -1,0 +1,4 @@
+Document ID: DOC003
+Title: Visitor Approval
+
+Visitor requests must be submitted 24 hours before the visit and approved by the host.

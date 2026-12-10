@@ -1,0 +1,4 @@
+Document ID: DOC009
+Title: Meeting Room No-Show
+
+Meeting rooms are released 15 minutes after the scheduled start if nobody checks in.

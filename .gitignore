@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.cache/
+*.faiss
+.streamlit/secrets.toml
+
+# Local environment
+.venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local logs
+logs/
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

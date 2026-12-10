@@ -1,0 +1,4 @@
+Document ID: DOC001
+Title: Visitor Registration
+
+Visitors must register at reception with a valid government-issued photo ID and host name.

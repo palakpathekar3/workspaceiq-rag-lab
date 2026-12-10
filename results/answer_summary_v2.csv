@@ -1,0 +1,2 @@
+total_questions,correctness_pct,abstention_accuracy_pct,unanswerable_rejection_pct,false_abstention_pct,citation_validity_answered_pct,faithfulness_pct,faithfulness_reviewed,faithfulness_review_complete,average_latency_seconds
+60,85.0,95.0,90.0,4.0,100.0,87.76,49,True,3.872

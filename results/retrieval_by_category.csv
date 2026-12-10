@@ -1,0 +1,13 @@
+method,category,hit_at_1,hit_at_3,hit_at_5,reciprocal_rank,evidence_recall,all_evidence_found
+bm25,direct,0.96,1.0,1.0,0.98,1.0,1.0
+bm25,false_premise,1.0,1.0,1.0,1.0,1.0,1.0
+bm25,multi_document,1.0,1.0,1.0,1.0,1.0,1.0
+bm25,paraphrased,0.26666666666666666,0.5333333333333333,0.6666666666666666,0.4111111111111111,0.6666666666666666,0.6666666666666666
+hybrid,direct,0.96,1.0,1.0,0.98,1.0,1.0
+hybrid,false_premise,1.0,1.0,1.0,1.0,1.0,1.0
+hybrid,multi_document,1.0,1.0,1.0,1.0,1.0,1.0
+hybrid,paraphrased,0.3333333333333333,0.4,0.6666666666666666,0.43,0.6666666666666666,0.6666666666666666
+tfidf,direct,0.96,1.0,1.0,0.98,1.0,1.0
+tfidf,false_premise,1.0,1.0,1.0,1.0,1.0,1.0
+tfidf,multi_document,1.0,1.0,1.0,1.0,1.0,1.0
+tfidf,paraphrased,0.4,0.5333333333333333,0.6,0.4577777777777778,0.6,0.6
