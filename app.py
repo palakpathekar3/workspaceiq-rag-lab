@@ -208,7 +208,7 @@ elif page == "Retrieval Explorer":
 
                 st.dataframe(
                     pd.DataFrame(rows),
-                    use_container_width=True
+                    width="stretch"
                 )
 
 
@@ -236,7 +236,8 @@ elif page == "Evaluation Lab":
         st.bar_chart(
             retrieval[
                 ["hit_at_1", "hit_at_3", "hit_at_5"]
-            ].T * 100
+            ].T * 100,
+            stack=False
         )
 
     paths = {
@@ -272,7 +273,8 @@ elif page == "Evaluation Lab":
                     "faithfulness_pct",
                     "abstention_accuracy_pct"
                 ]
-            ].T
+            ].T,
+            stack=False
         )
 
     st.warning(
